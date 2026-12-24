@@ -1,9 +1,3 @@
-import { useState } from 'react';
-
-import { CORE_CONCEPTS } from './data.js';
-import Header from './components/Header/Header.jsx';
-import CoreConcept from './components/CoreConcept.jsx';
-import TabButton from './components/TabButton.jsx';
 import reactImg from '../../assets/react-core-concepts.png';
 import './Header.css';
 
