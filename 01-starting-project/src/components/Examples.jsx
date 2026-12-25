@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
-import { EXAMPLES } from '../data.js';
-import { EXAMPLES } from '../data.js';
+import { EXAMPLES } from '../data.jsx';
+import { EXAMPLES } from '../data.jsx';
 
 export default function Examples() {
     const [selectedTopic, setSelectedTopic] = useState();
