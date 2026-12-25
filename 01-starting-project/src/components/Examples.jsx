@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 import { EXAMPLES } from '../data.jsx';
 import Section from './Section.jsx';
+import Tabs from './Tabs.jsx';
 import { EXAMPLES } from '../data.jsx';
 
 export default function Examples() {
@@ -28,6 +29,7 @@ export default function Examples() {
   }
   return (
     <Section title="Examples" id="examples">
+      <Tabs></Tabs>
         <menu>
             <TabButton
               isSelected={selectedTopic === 'components'}
