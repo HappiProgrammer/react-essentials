@@ -1,4 +1,6 @@
 import { useState } from 'react';
+
+import { EXAMPLES } from '../data.js';
 import { EXAMPLES } from '../data.js';
 
 export default function Examples() {
