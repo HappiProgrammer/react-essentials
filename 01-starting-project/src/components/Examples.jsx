@@ -1,5 +1,6 @@
 import { useState } from 'react';
 
+import TabButton from './TabButton.jsx';
 import { EXAMPLES } from '../data.js';
 import Section from './Section.jsx';
 import Tabs from './Tabs.jsx';
@@ -25,10 +26,12 @@ export default function Examples() {
         </pre>
       </div>
     );
-  }
+  } 
   return (
     <Section title="Examples" id="examples">
-      <Tabs buttons={
+      <Tabs
+       ButtonsContainer="menu"
+       buttons={
         <>
         <TabButton
                 isSelected={selectedTopic === 'components'}
