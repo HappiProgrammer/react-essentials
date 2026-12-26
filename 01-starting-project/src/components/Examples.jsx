@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { EXAMPLES } from '../data.jsx';
 import Section from './Section.jsx';
 import Tabs from './Tabs.jsx';
-import { EXAMPLES } from '../data.jsx';
 
 export default function Examples() {
     const [selectedTopic, setSelectedTopic] = useState();
