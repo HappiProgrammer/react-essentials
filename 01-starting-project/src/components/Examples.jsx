@@ -30,7 +30,7 @@ export default function Examples() {
   return (
     <Section title="Examples" id="examples">
       <Tabs buttons={
-        <>
+        <menu>
         <TabButton
                 isSelected={selectedTopic === 'components'}
                 onClick={() => handleSelect('components')}
@@ -55,7 +55,7 @@ export default function Examples() {
             >
                 State
             </TabButton> 
-          </>
+          </menu>
       }>
         {tabContent}
         </Tabs>
